@@ -29,7 +29,7 @@ root-groups=root
 
 Download selected release for our jail dir. We also should select arch and mirror 
 
-`sudo debootstrap --variant=buildd --arch amd64 xenial /var/chroot/ http://mirror.yandex.ru/ubuntu/rl.com/ubuntu/`
+`sudo debootstrap --variant=buildd --arch amd64 xenial /var/chroot/ http://archive.ubuntu.com/ubuntu/`
 
 
 
